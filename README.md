@@ -7,8 +7,11 @@ This repository contains my Power BI dashboards, data models, and reports create
 Includes PBIX files and screenshots of:
 
 1.Sales Analysis Dashboard
+
 2.Profit & Loss (P&L) Dashboard
+
 3.Customer Insights Dashboard
+
 4.KPI Tracking Dashboard
 
 --
@@ -17,8 +20,11 @@ Includes PBIX files and screenshots of:
 Power Query steps used for:
 
 1.Data cleaning
+
 2.Merging tables
+
 3.Transforming columns
+
 4.Applying DAX measures
 
 --
@@ -27,17 +33,24 @@ Power Query steps used for:
 Examples include:
 
 1.SUM(), AVERAGE()
+
 2.CALCULATE()
+
 3.FILTER()
+
 4.Time Intelligence Functions
+
 5.KPI calculations
 
 --
 
 **Tools & Skills Used**
 1.Power BI Desktop
+
 2.Power Query
+
 3.DAX (Data Analysis Expressions)
+
 4.Data Modeling
 5.Dashboard Design
 
