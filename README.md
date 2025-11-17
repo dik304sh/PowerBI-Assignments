@@ -4,6 +4,7 @@ Power BI projects showcasing data cleaning, modeling, DAX measures, and interact
 This repository contains my Power BI dashboards, data models, and reports created during my Data Analyst training and practice sessions.
 
 **Power BI Dashboards**
+
 Includes PBIX files and screenshots of:
 
 1.Sales Analysis Dashboard
@@ -17,6 +18,7 @@ Includes PBIX files and screenshots of:
 --
 
 **Data Model & Transformations**
+
 Power Query steps used for:
 
 1.Data cleaning
@@ -30,6 +32,7 @@ Power Query steps used for:
 --
 
 **DAX Measures Used**
+
 Examples include:
 
 1.SUM(), AVERAGE()
@@ -45,6 +48,7 @@ Examples include:
 --
 
 **Tools & Skills Used**
+
 1.Power BI Desktop
 
 2.Power Query
@@ -56,4 +60,5 @@ Examples include:
 
 --
 **Purpose of This Repo**
+
 To showcase my ability to build interactive dashboards, create meaningful visuals, and apply DAX for real-world business insights.
